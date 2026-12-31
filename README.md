@@ -1,2 +1,2 @@
-# task_manager_in_golang
+# Task Manager developed in Go
 CLI Task Manager using Go
